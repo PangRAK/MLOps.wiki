@@ -1,1 +1,0 @@
-Minikube 설치
