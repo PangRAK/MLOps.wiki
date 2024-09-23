@@ -3,7 +3,7 @@
 목차
 --
 * Requirements
-* Ubuntu 설치
+* [Ubuntu 설치](https://github.com/PangRAK/MLOps/wiki/Ubuntu-%EC%84%A4%EC%B9%98)
 * [Docker 설치](https://github.com/PangRAK/MLOps/wiki/Docker-%EC%84%A4%EC%B9%98)
 * Kubectl 설치
 * Minikube 설치
