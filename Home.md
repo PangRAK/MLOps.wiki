@@ -5,6 +5,7 @@
 * Requirements
 * [Ubuntu 설치](https://github.com/PangRAK/MLOps/wiki/Ubuntu-%EC%84%A4%EC%B9%98)
 * [Docker 설치](https://github.com/PangRAK/MLOps/wiki/Docker-%EC%84%A4%EC%B9%98)
+* nvidia-docker 설치
 * Kubectl 설치
 * Minikube 설치
 * Kubeflow 설치
