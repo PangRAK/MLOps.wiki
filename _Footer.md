@@ -1,7 +1,7 @@
 목차
 --
-* [Home](https://github.com/PangRAK/MLOps/wiki)
-* Requirements
+* [Home](https://github.com/PangRAK/MLOps/wiki)\
+* Requirements\
 다운로드
 --
 * [Ubuntu](https://github.com/PangRAK/MLOps/wiki/Ubuntu)
