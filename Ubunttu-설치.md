@@ -1,0 +1,1 @@
+Ubunttu 설치
