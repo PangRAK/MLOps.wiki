@@ -1,3 +1,8 @@
 Welcome to the MLOps wiki!
 
-- Getting Started
+- Requirements
+- Ubuntu
+- Docker
+- Kubectl
+- Minikube
+- Kubeflow
