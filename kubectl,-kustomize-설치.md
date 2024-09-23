@@ -1,1 +1,0 @@
-kubectl, kustomize 설치
