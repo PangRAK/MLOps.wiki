@@ -3,9 +3,9 @@
 목차
 --
 * Requirements
-* [Ubuntu 설치](https://github.com/PangRAK/MLOps/wiki/Ubuntu)
-* [Docker 설치](https://github.com/PangRAK/MLOps/wiki/Docker)
-* [NVIDIA-Docker 설치](https://github.com/PangRAK/MLOps/wiki/NVIDIA%E2%80%90Docker)
-* [Minikube 설치](https://github.com/PangRAK/MLOps/wiki/Minikube)
+* [Ubuntu](https://github.com/PangRAK/MLOps/wiki/Ubuntu)
+* [Docker](https://github.com/PangRAK/MLOps/wiki/Docker)
+* [NVIDIA-Docker](https://github.com/PangRAK/MLOps/wiki/NVIDIA%E2%80%90Docker)
+* [Minikube](https://github.com/PangRAK/MLOps/wiki/Minikube)
 * [kubectl, kustomize 설치](https://github.com/PangRAK/MLOps/wiki/kubectl,-kustomize)
-* Kubeflow 설치
+* [Kubeflow](https://github.com/PangRAK/MLOps/wiki/Kubeflow)
